@@ -14,3 +14,26 @@ Anika spends most of the afternoon responding to emails and attending meetings. 
 
 Evening 
 As Anika reviews her day, she feels frustrated by the lack of progress on her big goals. “If I could plan better and focus on what matters most, I’d feel more accomplished,” she resolves. 
+
+
+### Business Requirement:
+To help Anika to plan, organize and prioritize her daily tasks so that she can meet her deadlines and improve productivity.
+
+Use Cases:
+UC1: Create, Update and Delete tasks 
+	FR1: Create tasks when it is assigned 
+	FR2: Update tasks when any progress happens
+	FR3: Once tasks are completed delete from the list	
+UC2: Prioritize tasks
+	FR1: Categorize tasks 
+	FR2: Assign priority as High, Medium, Low	
+UC3: Assign time blocks to the tasks based on deadline
+	FR1: Schedule tasks by time blocks
+	FR2: Set a reminder for deadlines	
+UC4: Track time spent on each task and update status
+	FR1: Set a reminder for deadlines
+	FR2: Update status daily
+UC5: Review daily performance
+	FR1: Review the status of tasks
+	FR2: Analyze the daily productivity report
+
