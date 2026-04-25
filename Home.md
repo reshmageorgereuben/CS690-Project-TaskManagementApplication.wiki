@@ -20,20 +20,21 @@ As Anika reviews her day, she feels frustrated by the lack of progress on her bi
 To help Anika to plan, organize and prioritize her daily tasks so that she can meet her deadlines and improve productivity.
 
 Use Cases:
-UC1: Create, Update and Delete tasks 
-	FR1: Create tasks when it is assigned 
-	FR2: Update tasks when any progress happens
-	FR3: Once tasks are completed delete from the list	
-UC2: Prioritize tasks
-	FR1: Categorize tasks 
-	FR2: Assign priority as High, Medium, Low	
-UC3: Assign time blocks to the tasks based on deadline
-	FR1: Schedule tasks by time blocks
-	FR2: Set a reminder for deadlines	
-UC4: Track time spent on each task and update status
-	FR1: Set a reminder for deadlines
-	FR2: Update status daily
-UC5: Review daily performance
-	FR1: Review the status of tasks
-	FR2: Analyze the daily productivity report
+1) UC1: Create, Update and Delete tasks 
+  * [FR1 : Create tasks when a new task is assigned](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/issues/1)
+  * [FR2: : Update tasks when any progress happens](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/issues/2)
+  * [FR3: Once tasks are completed delete from the list](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/issues/3)
+	
+2) UC2: Prioritize tasks
+  * [FR4: Categorize tasks](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/issues/4) 
+  * [FR5: Assign priority as High, Medium, Low](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/issues/5)
+3) UC3: Assign time blocks to the tasks based on deadline
+  * [FR6: Schedule tasks by time blocks](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/issues/6)
+  * [FR7: Set a reminder for deadlines ](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/issues/7)	
+4) UC4: Track time spent on each task and update status
+  * [FR8: Track time of each task](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/issues/8)
+  * [FR9: Update status daily](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/issues/9)
+5) UC5: Review daily performance
+  * [FR10: Review the status of tasks](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/issues/10)
+  * [FR11: Analyze the daily productivity report](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/issues/11)
 
