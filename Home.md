@@ -38,3 +38,11 @@ Use Cases:
   * [FR10: Review the status of tasks](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/issues/10)
   * [FR11: Analyze the daily productivity report](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/issues/11)
 
+
+Non Functional Requirement
+* [NFR1: The system should be simple so that user can use it without any additional training](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/issues/12)
+* [NR2: The system should be available whenever the user needs to access and manage tasks](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/issues/13)
+
+
+
+
