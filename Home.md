@@ -21,7 +21,7 @@ To help Anika to plan, organize and prioritize her daily tasks so that she can m
 
 Use Cases:
 1) UC1: Create, Update and Delete tasks 
-  * [FR1 : Create tasks when a new task is assigned](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/issues/1)
+  * [FR1 : Create tasks when a new task is assigned](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/issues/1) 
   * [FR2: : Update tasks when any progress happens](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/issues/2)
   * [FR3: Once tasks are completed delete from the list](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/issues/3)
 	
@@ -43,6 +43,38 @@ Non Functional Requirement
 * [NFR1: The system should be simple so that user can use it without any additional training](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/issues/12)
 * [NR2: The system should be available whenever the user needs to access and manage tasks](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/issues/13)
 
+
+Constraints:
+o	The UI of the system will be console-based.
+o	The application must use dotnet latest version (10 currently)
+
+
+Prototype
+[Prototype](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/wiki/Protoype)
+
+Prioritization:
+
+Use Cases:
+UC1: Create, Update and Delete tasks 
+      * FR1: Create tasks when a new task is assigned 
+              Assigning high priority because the task should be created to manage or track the task.
+      * FR2: Update tasks when any progress happens (High Priority)
+              Assigning High priority because the task should be updated consistently to track the progress accurately
+      *	FR3: Once tasks are completed delete from the list (Medium Priority)
+              Assigning priority as medium because even if the delete functionality does not exist, we can track the completed tasks by changing its status
+UC2: Prioritize tasks
+	FR4: Categorize tasks (Medium Priority)
+Assigning as medium priority as the categorizing the task help in organizing the tasks but it doe not needs to a core functionality
+	FR5: Assign priority as High, Medium, Low (High Priority)
+Assigning high priority as the prioritization of tasks are crucial for management of the task
+UC3: Assign time blocks to the tasks based on deadline
+	FR6: Schedule tasks by time blocks (Medium Priority)
+Assigning medium priority as it is not that crucial for basic task management
+	FR7: Set a reminder for deadlines (Low Priority)
+Assigning low priority as setting reminder help in meeting the deadline but it is not necessary for basic operations	
+UC4: Track time spent on each task and update status
+	FR8: Track time of each task (Medium Priority)
+Assigning medium priority as it helps in improving productivity but it not necessary for basic operation
 
 
 
