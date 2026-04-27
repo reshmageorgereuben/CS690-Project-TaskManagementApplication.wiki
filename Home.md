@@ -23,7 +23,7 @@ To help Anika to plan, organize and prioritize her daily tasks so that she can m
 1) UC1: Create, Update and Delete tasks (High Priority)
   * [FR1 : Create tasks when a new task is assigned](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/issues/1) (High Priority)
   * [FR2: : Update tasks when any progress happens](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/issues/2) (High Priority)
-  * [FR3: Once tasks are completed delete from the list](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/issues/3) (Medium Priority)
+  * [FR3: Delete unwanted tasks](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/issues/3) (Medium Priority)
 	
 2) UC2: Prioritize tasks (High Priority)
   * [FR4: Categorize tasks](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/issues/4) (Medium Priority)
