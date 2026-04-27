@@ -60,29 +60,29 @@ To help Anika to plan, organize and prioritize her daily tasks so that she can m
 Use Cases:
 
 UC1: Create, Update and Delete tasks (High Priority) -  Assign high priority because this use case is the core functionality with which we can create and manage tasks
-* FR1: Create tasks when a new task is assigned (High Priority)  - Assigning high priority because the task should be created to manage or track the task.
-* FR2: Update tasks when any progress happens (High Priority) - Assigning High priority because the task should be updated consistently to track the progress accurately
-* FR3: Delete unwanted tasks (Medium Priority) - Assigning priority as medium because even if the delete functionality does not exist, we can track the completed tasks by changing its status
+* FR1: Create tasks when a new task is assigned (High Priority)  - Assigning high priority because the task needs be created to manage or track the task.
+* FR2: Update tasks when any progress happens (High Priority) - Assigning High priority because the task needs be updated consistently to track the progress accurately
+* FR3: Delete unwanted tasks (Medium Priority) - Assigning priority as medium because even if the delete functionality does not exist, we can change its status
 
 UC2: Prioritize tasks (High Priority) - Assigning high priority as the prioritization helps in managing tasks
-* FR4: Categorize tasks (Medium Priority) - Assigning as medium priority as the categorizing the task help in organizing the tasks but it does not needs to a core functionality
+* FR4: Categorize tasks (Medium Priority) - Assigning as medium priority as the categorizing the task help in organizing the tasks but even without categorizing the core functionality is still available
 * FR5: Assign priority as High, Medium, Low (High Priority) - Assigning high priority as the prioritization of tasks are crucial for management of the task
 
 UC3: Assign time blocks to the tasks based on deadline (Medium Priority) - Assigning medium priority because scheduling helps in improving efficient but it is not needed for the basic functionality of the system
 * FR6: Schedule tasks by time blocks (Medium Priority) - Assigning medium priority as it is not that crucial for basic task management
-* FR7: Set a reminder for deadlines (Low Priority) - Assigning low priority as setting reminder help in meeting the deadline but it is not necessary for basic operations
+* FR7: Set a reminder for deadlines (Low Priority) - Assigning low priority as setting reminder helps in meeting the deadline but it is not necessary for basic operations
 	
 UC4: Track time spent on each task and update status - Assigning medium priority because tracking the task helps in improving efficient but even without it system can work.
-* FR8: Track time of each task (Medium Priority) - Assigning medium priority as it helps in improving productivity but it not necessary for basic operation
-* FR9: Update status daily (High Priority) - Assigning high priority as it is essential for tracking progress
+* FR8: Track time of each task (Medium Priority) - Assigning medium priority as it helps in improving productivity but it not necessary for managing tasks.
+* FR9: Update status daily (High Priority) - Assigning high priority as it is essential for core functionality of task management
 
-UC5: Review daily performance (Low Priority) -  Assigning low priority because reviewing helps in analysis productivity but not need for basic task management operation 
+UC5: Review daily performance (Low Priority) -  Assigning low priority because reviewing helps with analyzing productivity but is not needed for basic task management operation 
 * FR10: Review the status of tasks (Medium Priority) - Assigning medium priority as it not essential for core functionality
 * FR11: Analyze the daily productivity report (Low Priority) - Assigning low priority as not required for core functionality. It can be considered additional feature.
 
 Non Functional Requirements:
-* NFR1: Usability -> Anika struggles with organization, so the system should be simple so that she can use it without any additional training (High Priority) - Assigning High Priority because the system should be a simple to help user to organize tasks efficiently
-* NFR2: Availability-> The system should be available whenever user needs to access and manage tasks. (Medium Priority) -Assigning Medium Priority as the application is console based and used based by a single user, the downtime would be occasional.
+* NFR1: Usability -> Anika struggles with organization, so the system should be intuitive so that she can use it without any additional training (High Priority) - Assigning High Priority because a simple UI helps user to organize tasks efficiently.
+* NFR2: Availability-> The system should be available whenever user needs to access and manage tasks. (Medium Priority) -Assigning Medium Priority as the application is console based and used by a single user, the downtime would be occasional.
 
 
 
