@@ -17,7 +17,7 @@ As Anika reviews her day, she feels frustrated by the lack of progress on her bi
 
 
 ### Business Requirement:
-To help Anika to plan, organize and prioritize her daily tasks so that she can meet her deadlines and improve productivity.
+To help Anika plan, organize and prioritize her daily tasks so that she can meet her deadlines and improve productivity.
 
 ### Use Cases:
 1) UC1: Create, Update and Delete tasks (High Priority)
