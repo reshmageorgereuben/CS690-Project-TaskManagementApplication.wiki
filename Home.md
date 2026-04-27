@@ -62,7 +62,7 @@ Use Cases:
 UC1: Create, Update and Delete tasks (High Priority) -  Assign high priority because this use case is the core functionality with which we can create and manage tasks
 * FR1: Create tasks when a new task is assigned (High Priority)  - Assigning high priority because the task should be created to manage or track the task.
 * FR2: Update tasks when any progress happens (High Priority) - Assigning High priority because the task should be updated consistently to track the progress accurately
-* FR3: Once tasks are completed delete from the list (Medium Priority) - Assigning priority as medium because even if the delete functionality does not exist, we can track the completed tasks by changing its status
+* FR3: Delete unwanted tasks (Medium Priority) - Assigning priority as medium because even if the delete functionality does not exist, we can track the completed tasks by changing its status
 
 UC2: Prioritize tasks (High Priority) - Assigning high priority as the prioritization helps in managing tasks
 * FR4: Categorize tasks (Medium Priority) - Assigning as medium priority as the categorizing the task help in organizing the tasks but it does not needs to a core functionality
