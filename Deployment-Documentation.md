@@ -39,14 +39,14 @@ The file is automatically created on first run
 Data is stored in a pipe-separated format (|)
 No database setup is required
 
-7. Example Usage Flow
+### 7. Example Usage Flow
 * Run the application using `dotnet .\TaskManagementApplication.dll`
-* Choose an "Create Task" option from the menu
+* Choose "Create Task" option from the menu
 * Enter task details when prompted
 * Data is saved automatically
 * Exit the application when finished
 
-8. Troubleshooting
+### 8. Troubleshooting
 * If your are getting "dotnet command not found" try installing .NET and restart terminal
 * If your file is  not updating, ensure you have write permissions in the project folder
 
