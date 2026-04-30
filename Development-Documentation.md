@@ -32,7 +32,7 @@ High Level Components:
  3)Data Layer
    * Reads and Store data in a file
 
-##5.Project Structure
+## 5.Project Structure
 
 - TaskManagementApplication
   - ConsoleUI.cs
@@ -60,9 +60,48 @@ High Level Components:
   * Select task by id
   * Delete task by id
 
+6.5 Set Priority and Category
+  * Select task by id
+  * Set Priority and Category by id
+
 6.5 Input Validation
   * Task Name and Task description cannot have "|" symbol.
   * Deadline should be greater than or equal to today
+
+## 7.File Storage Design
+
+File: tasks-list.txt
+
+Format: `TaskId|TaskName|Description|Deadline|Priority|Category|Start Date|End Date|Status`
+
+Example: `1|Fix UI Bug|Resolve layout issue|2026-05-01|High|Work|04/29/2026|05/01/2026|Pending`
+
+## Key Class Description
+
+8.1 Program.cs : Entry point of the program that start a console application and launches UI.
+
+8.2 Console.cs: Handles menu display, user prompts, navigation flow
+
+8.3 Domain.cs: Handles all domain classes
+
+8.4 DataManager: Manages all task-related data in the application.
+
+8.5 FileSave.cs: Handles all file operations related to task storage
+
+8.6 Task: Represent a Task entity
+
+public class Task
+{
+    public int TaskId { get; set; }
+    public string TaskName { get; set; }
+    public string Description { get; set; }
+    public DateTime Deadline { get; set; }
+    public string Priority { get; set; }
+    public string Category{ get; set; }
+    public string Status { get; set; }
+    public DateTime Start Time{ get; set; }
+    public DateTime End Time{ get; set; }
+}
 
 
 
