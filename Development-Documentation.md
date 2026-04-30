@@ -3,10 +3,10 @@
 The Task Management Application is a console based system developed in C# using .NET. It allows users to create, view, update and delete tasks along with other managing task attributes such as priority, category, deadline and status. The systems stores data in a file for persistence.
 
 ## 2. Objective
-Provide a simple interface to manage tasks efficiently.
-Allow CRUD operations on tasks
-Store data in a file.
-Ensure input validation and user friendly interaction.
+ Provide a simple interface to manage tasks efficiently.
+ Allow CRUD operations on tasks
+ Store data in a file.
+ Ensure input validation and user friendly interaction.
 
 ## 3.Technologies Used
 
