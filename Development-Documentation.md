@@ -91,6 +91,7 @@ Example: `1|Fix UI Bug|Resolve layout issue|2026-05-01|High|Work|04/29/2026|05/0
 
 8.6 Task: Represent a Task entity
 
+
 `public class Task
 {
     public int TaskId { get; set; }
@@ -103,6 +104,7 @@ Example: `1|Fix UI Bug|Resolve layout issue|2026-05-01|High|Work|04/29/2026|05/0
     public DateTime Start Time{ get; set; }
     public DateTime End Time{ get; set; }
 }`
+
 
 
 
