@@ -74,7 +74,8 @@ Navigation Path:
 
 * The user will prompted to enter a task id
 * Once the task id is entered, the system will validate the input
-* After validation, a sub menu will be displayed with the following options
+* If the id is invalid, an error message is displayed and the user will be prompted with a confirmation message: "Do you want to continue managing tasks?"
+* If the id is valid, a sub menu will be displayed with the following options
     - Update Task
     - Delete Task
     - Set Priority
@@ -106,7 +107,7 @@ Validation Rules:
 
 Flow Control
 - After successfully updating a task, the user will be prompted with a confirmation message: "Do you want to continue managing tasks?"
-- The user can choose to continue by entering "y / Y" or pressing "Enter"
+- The user can choose to continue by entering "y / Y" or pressing "Enter". The system will then prompt the user to enter a task ID.
 - If the user enters "n / N", the system will return to the "Main Menu"
 - Any other input will display an "error message" and prompt the user to enter a valid response
 
@@ -120,7 +121,8 @@ Navigation Path:
 
 * The user will prompted to enter a task id
 * Once the task id is entered, the system will validate the input
-* After validation, a submenu will be displayed with the following options
+* If the id is invalid, an error message is displayed and the user will be prompted with a confirmation message: "Do you want to continue managing tasks?"
+* If the id is valid, a submenu will be displayed with the following options
     - Update Task
     - Delete Task
     - Set Priority
@@ -144,7 +146,7 @@ Navigation Path:
 
 Flow Control
 - After successfully deleting a task, the user will be prompted with a confirmation message: "Do you want to continue managing tasks?"
-- The user can choose to continue by entering "y / Y" or pressing "Enter"
+- The user can choose to continue by entering "y / Y" or pressing "Enter". The system will then prompt the user to enter a task ID.
 - If the user enters "n / N", the system will return to the "Main Menu"
 - Any other input will display an "error message" and prompt the user to enter a valid response
 
@@ -159,7 +161,8 @@ Navigation Path:
 
 * The user will prompted to enter a task id
 * Once the task id is entered, the system will validate the input
-* After validation, a submenu will be displayed with the following options
+* If the id is invalid, an error message is displayed and the user will be prompted with a confirmation message: "Do you want to continue managing tasks?"
+* If the id valid, a submenu will be displayed with the following options
     - Update Task
     - Delete Task
     - Set Priority
@@ -185,7 +188,7 @@ Navigation Path:
 
 Flow Control
 - After successfully setting the priority, the user will be prompted with a confirmation message: "Do you want to continue managing tasks?"
-- The user can choose to continue by entering "y / Y" or pressing "Enter"
+- The user can choose to continue by entering "y / Y" or pressing "Enter". The system will then prompt the user to enter a task ID.
 - If the user enters "n / N", the system will return to the "Main Menu"
 - Any other input will display an "error message" and prompt the user to enter a valid response.
 
@@ -199,7 +202,8 @@ Navigation Path:
 
 * The user will prompted to enter a task id
 * Once the task id is entered, the system will validate the input
-* After validation, a submenu will be displayed with the following options
+* If the id is invalid, an error message is displayed and the user will be prompted with a confirmation message: "Do you want to continue managing tasks?
+* If the id is valid, a submenu will be displayed with the following options
     - Update Task
     - Delete Task
     - Set Priority
@@ -224,7 +228,7 @@ Navigation Path:
 
 Flow Control
 - After successfully setting the category, the user will be prompted with a confirmation message: "Do you want to continue managing tasks?"
-- The user can choose to continue by entering "y / Y" or pressing "Enter"
+- The user can choose to continue by entering "y / Y" or pressing "Enter". The system will then prompt the user to enter a task ID.
 - If the user enters "n / N", the system will return to the "Main Menu"
 - Any other input will display an "error message" and prompt the user to enter a valid response.
 
