@@ -184,11 +184,49 @@ Navigation Path:
 
 
 Flow Control
-- After successfully deleting a task, the user will be prompted with a confirmation message: "Do you want to continue managing tasks?"
+- After successfully setting the priority, the user will be prompted with a confirmation message: "Do you want to continue managing tasks?"
 - The user can choose to continue by entering "y / Y" or pressing "Enter"
 - If the user enters "n / N", the system will return to the "Main Menu"
-- Any other input will display an "error message" and prompt the user to enter a valid response
+- Any other input will display an "error message" and prompt the user to enter a valid response.
 
+**5) Set Category[FR5] :** This feature helps user to set category for the selected task.
+
+
+Navigation Path:
+* Start from the Main Menu
+* Select the "View Task" option
+* The system will display existing list of tasks
+
+* The user will prompted to enter a task id
+* Once the task id is entered, the system will validate the input
+* After validation, a submenu will be displayed with the following options
+    - Update Task
+    - Delete Task
+    - Set Priority
+    - Set Category
+    - Schedule Time Block
+    - Track Time 
+    - Exit
+* The user must select the "Set Category" option from the submenu to proceed..
+
+<img width="967" height="302" alt="image" src="https://github.com/user-attachments/assets/081498fe-d70c-4a01-97d5-94fa32efcc5a" />
+
+
+* The current category value will be display.
+* The user will also be prompted to select a new category from "Work/Errand/Personal".
+
+<img width="238" height="108" alt="image" src="https://github.com/user-attachments/assets/f3539d62-2535-4d19-bdfe-e91fbebf36ee" />
+
+* After selecting the category a success message will be displayed confirming the update
+
+<img width="192" height="33" alt="image" src="https://github.com/user-attachments/assets/ba50ad8d-b1d6-4ad9-80c6-cb9687f43173" />
+
+
+Flow Control
+- After successfully setting the category, the user will be prompted with a confirmation message: "Do you want to continue managing tasks?"
+- The user can choose to continue by entering "y / Y" or pressing "Enter"
+- If the user enters "n / N", the system will return to the "Main Menu"
+- Any other input will display an "error message" and prompt the user to enter a valid response.
 
 
 
