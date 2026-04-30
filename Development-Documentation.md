@@ -22,14 +22,14 @@ The Task Management Application is a console based system developed in C# using 
 
 High Level Components:
 
- 1)UI Console
+ 1) UI Console
    * Handles User Interaction
    * Displays menus and prompts
 
- 2)Business Logic Layer
+ 2) Business Logic Layer
    * Handles task operations
 
- 3)Data Layer
+ 3) Data Layer
    * Reads and Store data in a file
 
 ## 5.Project Structure
