@@ -17,7 +17,7 @@ Before using the application, ensure the following are installed:
 3. Extract the downloaded file to your local system
 
 
-4. How to Run the Application:
+### How to Run the Application:
 
 Step 1: Open a terminal inside the project folder.
 Step 2: Run the application `dotnet .\TaskManagementApplication.dll`
