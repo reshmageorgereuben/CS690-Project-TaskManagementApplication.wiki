@@ -58,7 +58,7 @@ Flow Control:
 
           1)Pressing "Enter" or
           2)Entering "y/Y"   
-* If user choose to discontinue by entering "n / N" the application will go back to Main menu.
+* If user chooses to not continue by entering "n / N" the application will go back to Main menu.
 * Any other input will throw an error message and prompt user to enter valid input.
 
 <img width="304" height="36" alt="image" src="https://github.com/user-attachments/assets/9498cb8d-8d66-48a8-bac6-2df1a433a392" />
@@ -74,7 +74,7 @@ Navigation Path:
 
 * The user will prompted to enter a task id
 * Once the task id is entered, the system will validate the input
-* After validation, a submenu will be displayed with the following options
+* After validation, a sub menu will be displayed with the following options
     - Update Task
     - Delete Task
     - Set Priority
@@ -87,7 +87,7 @@ Navigation Path:
 <img width="952" height="325" alt="image" src="https://github.com/user-attachments/assets/b4894da7-2e3d-478a-adf8-413664460616" />
 
 
-### Inputs Required 
+### Inputs
 
 - Task Name (Text Input – displayed with current value, optional to update)
 - Task Description (Text Input – displayed with current value, optional to update)
