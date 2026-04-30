@@ -7,41 +7,20 @@ This document explains how to download, set up and run Task Management Console A
 
 Before using the application, ensure the following are installed:
 
-* NET SDK (latest version recommended)
-* Git (to clone the repository)
-* GitHub Codespaces or Visual Studio Code (optional but recommended)
+* .NET SDK installed (version 8.0 or above recommended)
+* Command line access (Terminal / PowerShell / Command Prompt)
 
 3. How to Download the Application
 
-Option 1: Clone from GitHub
-* Run the following command in terminal:
-
-`git clone <repository-url>`
-
-* Then navigate into the project folder:
-
-`cd TaskManagementApplication`
-
-Option 2: Download ZIP
-* Go to the GitHub repository
-* Click Code → Download ZIP
-* Extract the ZIP file
-* Open the folder in VS Code or Codespaces
+1. Navigate to GitHub link : [Release Link](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/releases/tag/v1.0.0)
+2. Click on _TaskManagementApplication.zip_ link
+3. Extract the downloaded file to your local system
 
 
 4. How to Run the Application:
 
-Step 1: Open Terminal
-Open a terminal inside the project folder.
-
-Step 2: Restore Dependencies
-`dotnet restore`
-
-Step 3: Build the Application
-`dotnet build`
-
-Step 4: Run the Application
-`dotnet run`
+Step 1: Open a terminal inside the project folder.
+Step 2: Run the application `dotnet .\TaskManagementApplication.dll`
 
 5. How to Use the Application
 
@@ -63,7 +42,7 @@ Data is stored in a pipe-separated format (|)
 No database setup is required
 
 7. Example Usage Flow
-* Run the application using dotnet run
+* Run the application using `dotnet .\TaskManagementApplication.dll`
 * Choose an "Create Task" option from the menu
 * Enter task details when prompted
 * Data is saved automatically
