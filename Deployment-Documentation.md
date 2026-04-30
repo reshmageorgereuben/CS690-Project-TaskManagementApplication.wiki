@@ -8,19 +8,19 @@ Before using the application, ensure the following are installed:
 * .NET installed (version 10.0 or above recommended)
 * Command line access (Terminal / PowerShell / Command Prompt)
 
-### 3.How to Download the Application
+### 3. How to Download the Application
 
-1. Navigate to GitHub link : [Release Link](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/releases/tag/v1.0.0)
+1. Navigate to GitHub link : [Release Link](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/releases)
 2. Click on _TaskManagementApplication.zip_ link
 3. Extract the downloaded file to your local system
 
 
-### 4.How to Run the Application:
+### 4. How to Run the Application:
 
 Step 1: Open a terminal inside the project folder by right clicking anywhere in the directory and selecting the option open terminal.
 Step 2: To run the application use the following command `dotnet .\TaskManagementApplication.dll`
 
-### 5.How to Use the Application
+### 5. How to Use the Application
 
 Once the application starts, a console menu will appear.
 
