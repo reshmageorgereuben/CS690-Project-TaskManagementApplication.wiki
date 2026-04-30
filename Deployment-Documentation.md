@@ -10,7 +10,7 @@ Before using the application, ensure the following are installed:
 * .NET SDK installed (version 8.0 or above recommended)
 * Command line access (Terminal / PowerShell / Command Prompt)
 
-3. How to Download the Application
+### How to Download the Application
 
 1. Navigate to GitHub link : [Release Link](https://github.com/reshmageorgereuben/CS690-Project-TaskManagementApplication/releases/tag/v1.0.0)
 2. Click on _TaskManagementApplication.zip_ link
