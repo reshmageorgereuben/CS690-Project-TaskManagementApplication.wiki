@@ -76,7 +76,7 @@ Format: `TaskId|TaskName|Description|Deadline|Priority|Category|Start Date|End D
 
 Example: `1|Fix UI Bug|Resolve layout issue|2026-05-01|High|Work|04/29/2026|05/01/2026|Pending`
 
-## Key Class Description
+## 8 Key Class Description
 
 8.1 Program.cs : Entry point of the program that start a console application and launches UI.
 
