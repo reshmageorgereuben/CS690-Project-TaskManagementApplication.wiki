@@ -20,9 +20,9 @@ Navigation Path:
 
 
 Inputs Required:
-* Task Name (Text Input)
-* Task Description (Text Input)
-* Deadline(Date) (Text Input)
+* Task Name (Text Input, required)
+* Task Description (Text Input, required)
+* Deadline(Date) (Text Input, required)
 * Priority(Dropdown: None/High/Medium/Low)
 * Category(Dropdown: None/Work/Personal/Errand)
 * Start Time
@@ -70,9 +70,128 @@ Flow Control:
 Navigation Path:
 * Start from the Main Menu
 * Select the "View Task" option
-* The system will prompt the user to enter task details
-* The user can then enter the required task details to create a new task
+* The system will display existing list of tasks
 
+* The user will prompted to enter a task id
+* Once the task id is entered, the system will validate the input
+* After validation, a submenu will be displayed with the following options
+    - Update Task
+    - Delete Task
+    - Set Priority
+    - Set Category
+    - Schedule Time Block
+    - Track Time 
+    - Exit
+* The user must select the "Update Task" option from the submenu to proceed with updating the task details
+
+<img width="952" height="325" alt="image" src="https://github.com/user-attachments/assets/b4894da7-2e3d-478a-adf8-413664460616" />
+
+
+### Inputs Required 
+
+- Task Name (Text Input – displayed with current value, optional to update)
+- Task Description (Text Input – displayed with current value, optional to update)
+- Deadline (Date Input – displayed with current value, optional to update)
+- Priority (Dropdown: None / High / Medium / Low – displayed with current value, optional to update)
+- Category (Dropdown: None / Work / Personal / Errand – displayed with current value, optional to update)
+- Start Time (Displayed with current value, optional to update)
+- End Time (Displayed with current value, optional to update)
+- Status (Dropdown: None / To Do / In Progress / Completed – displayed with current value, optional to update)
+
+<img width="537" height="152" alt="image" src="https://github.com/user-attachments/assets/c3c63bd6-3863-4539-8639-8d66e93e27f5" />
+
+Validation Rules:
+* Task Name and Task Description must NOT contain the "|" symbol
+*  DeadLine must be greater than or equal to today’s date.
+
+Flow Control
+- After successfully updating a task, the user will be prompted with a confirmation message: "Do you want to continue managing tasks?"
+- The user can choose to continue by entering "y / Y" or pressing "Enter"
+- If the user enters "n / N", the system will return to the "Main Menu"
+- Any other input will display an "error message" and prompt the user to enter a valid response
+
+**3) Delete Task [FR3] :** This feature helps user to delete existing task.
+
+
+Navigation Path:
+* Start from the Main Menu
+* Select the "View Task" option
+* The system will display existing list of tasks
+
+* The user will prompted to enter a task id
+* Once the task id is entered, the system will validate the input
+* After validation, a submenu will be displayed with the following options
+    - Update Task
+    - Delete Task
+    - Set Priority
+    - Set Category
+    - Schedule Time Block
+    - Track Time 
+    - Exit
+* The user must select the "Delete Task" option from the submenu to proceed with deleting the task.
+
+<img width="1032" height="330" alt="image" src="https://github.com/user-attachments/assets/9ad706ea-860c-42bf-9bf4-66e5dd92285a" />
+
+* The user will be prompted with a confirmation message: "Do you want to delete?"
+* The user can choose to continue by entering "y / Y" or pressing "Enter", which will delete the task from list after confirmation
+
+<img width="269" height="28" alt="image" src="https://github.com/user-attachments/assets/ee5826b9-ca7f-45df-aff4-88dc650f3361" />
+
+* If the user enters "n / N", the deletion will be cancelled.
+* After cancellation the user will be prompted with a confirmation message: "Do you want to continue managing tasks?" 
+<img width="376" height="35" alt="image" src="https://github.com/user-attachments/assets/dffb36e8-c462-48fc-9ba0-4aeb1fef4d25" />
+
+
+Flow Control
+- After successfully deleting a task, the user will be prompted with a confirmation message: "Do you want to continue managing tasks?"
+- The user can choose to continue by entering "y / Y" or pressing "Enter"
+- If the user enters "n / N", the system will return to the "Main Menu"
+- Any other input will display an "error message" and prompt the user to enter a valid response
+
+
+**4) Set Priority [FR4] :** This feature helps user to set priority for the selected task.
+
+
+Navigation Path:
+* Start from the Main Menu
+* Select the "View Task" option
+* The system will display existing list of tasks
+
+* The user will prompted to enter a task id
+* Once the task id is entered, the system will validate the input
+* After validation, a submenu will be displayed with the following options
+    - Update Task
+    - Delete Task
+    - Set Priority
+    - Set Category
+    - Schedule Time Block
+    - Track Time 
+    - Exit
+* The user must select the "Set Priority" option from the submenu to proceed with deleting the task.
+
+<img width="972" height="311" alt="image" src="https://github.com/user-attachments/assets/d6e61585-8a82-4641-908c-88130894a6a8" />
+
+
+* The current priority value will be display.
+* The user will also be prompted to select a priority from "High/Medium/Low".
+
+<img width="240" height="112" alt="image" src="https://github.com/user-attachments/assets/af8f734d-ae72-44fe-b740-e364b89cfa0b" />
+
+* After selecting the priority a success message will be displayed
+
+<img width="191" height="32" alt="image" src="https://github.com/user-attachments/assets/d62aebed-cf55-4f75-b4fc-f8af3f35b5dd" />
+
+
+* If the user enters "n / N", the deletion will be cancelled.
+* After cancellation the user will be prompted with a confirmation message: "Do you want to continue managing tasks?" 
+<img width="376" height="35" alt="image" src="https://github.com/user-attachments/assets/dffb36e8-c462-48fc-9ba0-4aeb1fef4d25" />
+
+
+Flow Control
+- After successfully deleting a task, the user will be prompted with a confirmation message: "Do you want to continue managing tasks?"
+- The user can choose to continue by entering "y / Y" or pressing "Enter"
+- If the user enters "n / N", the system will return to the "Main Menu"
+- Any other input will display an "error message" and prompt the user to enter a valid response
 
 
 
