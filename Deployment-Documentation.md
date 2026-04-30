@@ -30,7 +30,7 @@ Main Menu :
 * Review Performance
 * Exit
 
-6. Data Storage
+### 6. Data Storage
 All tasks are stored in a local file:
 `tasks-list.txt`
 
