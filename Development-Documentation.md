@@ -92,7 +92,7 @@ Example: `1|Fix UI Bug|Resolve layout issue|2026-05-01|High|Work|04/29/2026|05/0
 8.6 Task: Represent a Task entity
 
 
-`
+```cs
 public class Task
 {
     public int TaskId { get; set; }
@@ -105,7 +105,7 @@ public class Task
     public DateTime Start Time{ get; set; }
     public DateTime End Time{ get; set; }
 }
-`
+```
 
 
 
