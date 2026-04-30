@@ -19,10 +19,10 @@ Before using the application, ensure the following are installed:
 
 ### How to Run the Application:
 
-Step 1: Open a terminal inside the project folder.
-Step 2: Run the application `dotnet .\TaskManagementApplication.dll`
+Step 1: Open a terminal inside the project folder by right clicking anywhere in the directory and selecting the option open terminal.
+Step 2: To run the application use the following command `dotnet .\TaskManagementApplication.dll`
 
-5. How to Use the Application
+### How to Use the Application
 
 Once the application starts, a console menu will appear.
 
@@ -49,9 +49,6 @@ No database setup is required
 * Exit the application when finished
 
 8. Troubleshooting
-* If your are getting "dotnet command not found" try installing .NET SDK and restart terminal
-* If application does not start run
-     `dotnet build`
-     ` dotnet run`
+* If your are getting "dotnet command not found" try installing .NET and restart terminal
 * If your file is  not updating, ensure you have write permissions in the project folder
 
