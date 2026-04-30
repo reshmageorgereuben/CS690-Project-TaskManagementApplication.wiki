@@ -167,24 +167,20 @@ Navigation Path:
     - Schedule Time Block
     - Track Time 
     - Exit
-* The user must select the "Set Priority" option from the submenu to proceed with deleting the task.
+* The user must select the "Set Priority" option from the submenu to proceed..
 
 <img width="972" height="311" alt="image" src="https://github.com/user-attachments/assets/d6e61585-8a82-4641-908c-88130894a6a8" />
 
 
 * The current priority value will be display.
-* The user will also be prompted to select a priority from "High/Medium/Low".
+* The user will also be prompted to select a new priority from "High/Medium/Low".
 
 <img width="240" height="112" alt="image" src="https://github.com/user-attachments/assets/af8f734d-ae72-44fe-b740-e364b89cfa0b" />
 
-* After selecting the priority a success message will be displayed
+* After selecting the priority a success message will be displayed confirming the update
 
 <img width="191" height="32" alt="image" src="https://github.com/user-attachments/assets/d62aebed-cf55-4f75-b4fc-f8af3f35b5dd" />
 
-
-* If the user enters "n / N", the deletion will be cancelled.
-* After cancellation the user will be prompted with a confirmation message: "Do you want to continue managing tasks?" 
-<img width="376" height="35" alt="image" src="https://github.com/user-attachments/assets/dffb36e8-c462-48fc-9ba0-4aeb1fef4d25" />
 
 
 Flow Control
