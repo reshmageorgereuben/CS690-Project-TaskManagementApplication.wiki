@@ -7,28 +7,31 @@ This document explains how to download, set up and run Task Management Console A
 
 Before using the application, ensure the following are installed:
 
-.NET SDK (latest version recommended)
-Git (to clone the repository)
-GitHub Codespaces or Visual Studio Code (optional but recommended)
+* NET SDK (latest version recommended)
+* Git (to clone the repository)
+* GitHub Codespaces or Visual Studio Code (optional but recommended)
 
 3. How to Download the Application
+
 Option 1: Clone from GitHub
+* Run the following command in terminal:
 
-Run the following command in terminal:
-`git clone <repository-url>` 
+`git clone <repository-url>`
 
-Then navigate into the project folder:
+* Then navigate into the project folder:
+
 `cd TaskManagementApplication`
 
 Option 2: Download ZIP
-Go to the GitHub repository
-Click Code → Download ZIP
-Extract the ZIP file
-Open the folder in VS Code or Codespaces
+* Go to the GitHub repository
+* Click Code → Download ZIP
+* Extract the ZIP file
+* Open the folder in VS Code or Codespaces
 
-4. How to Run the Application
+
+4. How to Run the Application:
+
 Step 1: Open Terminal
-
 Open a terminal inside the project folder.
 
 Step 2: Restore Dependencies
