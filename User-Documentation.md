@@ -5,8 +5,7 @@ Existing features:
 
 The application starts with displaying reminder dashboard and a menu with options to Create Task, View Task, Review Performance and Exit
 
-<img width="361" height="168" alt="image" src="https://github.com/user-attachments/assets/287a6b15-5a38-46a4-b7b4-6b8709c56332" />
-
+<img width="481" height="348" alt="image" src="https://github.com/user-attachments/assets/62ccbd88-6a9d-4da6-b07d-a897f0c15010" />
 
 (Iteration 1) 
 
@@ -234,12 +233,41 @@ Flow Control
 
 (Iteration 2)
 
-** Task Reminder Dashboard [FR7]: This feature help user to set reminder for the upcoming deadlines. It shows the list tasks that are due till tomorrow.
+** 6. Task Reminder Dashboard [FR7]: This feature help user to set reminder for the upcoming deadlines. It shows the list tasks that are due till tomorrow.
 
 
 Navigation Path:
 * Reminder dashboard is the first screen that is getting displayed when the application starts.
 <img width="431" height="198" alt="image" src="https://github.com/user-attachments/assets/cafc5602-4046-4abb-9e3a-4e1d84bb02f5" />
+
+Flow Control
+- Main menu will be displayed after the reminder dashboard.
+
+
+** 7. Time Tracking dashboard [FR8]: This feature help user to view the time spent on each task.
+
+
+Navigation Path:
+* Select "Time Tracker" option from main menu.
+<img width="746" height="289" alt="image" src="https://github.com/user-attachments/assets/cd0c1705-5f12-4063-93f2-e4c89a3568a9" />
+
+
+Flow Control
+- Main menu will be displayed after the time tracker dashboard.
+
+** 8. Daily Status Update[FR9]: This feature helps user to get the information on the status of every task. It also allows user to change the status of the task.
+
+Daily Status Update dashboard gives task information such as task id, task name, description, deadline, priority, status
+
+<img width="749" height="283" alt="image" src="https://github.com/user-attachments/assets/432b1c52-2ec2-4501-a09a-4574d1cdfd9f" />
+
+<img width="221" height="72" alt="image" src="https://github.com/user-attachments/assets/57376946-668d-4a6b-adb3-284556f9e0bc" />
+
+
+
+
+
+
 
 
 
