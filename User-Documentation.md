@@ -233,7 +233,7 @@ Flow Control
 
 (Iteration 2)
 
-**6) Task Reminder Dashboard [FR7]: This feature help user to set reminder for the upcoming deadlines. It shows the list tasks that are due till tomorrow.
+**6) Task Reminder Dashboard [FR7]:** This feature help user to set reminder for the upcoming deadlines. It shows the list tasks that are due till tomorrow.
 
 
 Navigation Path:
@@ -244,7 +244,7 @@ Flow Control
 - Main menu will be displayed below the reminder dashboard.
 
 
-**7) Time Tracking dashboard [FR8]: This feature help user to view the time spent on each task.
+**7) Time Tracking dashboard [FR8]:** This feature help user to view the time spent on each task.
 
 
 Navigation Path:
@@ -255,7 +255,7 @@ Navigation Path:
 Flow Control
 - Main menu will be displayed below the time tracker dashboard.
 
-**8) Daily Status Update[FR9]: This feature helps user to get the information on the status of every task. It also allows the user to change the status of a task.
+**8) Daily Status Update[FR9]:** This feature helps user to get the information on the status of every task. It also allows the user to change the status of a task.
 
 Daily Status Update dashboard gives task information such as task id, task name, description, deadline, priority, status.
 
@@ -269,7 +269,7 @@ Navigation Path:
 Flow Control
 - Main menu will be displayed below daily status update dashboard.
 
-**9) Review the status of tasks [FR10]: This feature gives the review and report on task based on its status.
+**9) Review the status of tasks [FR10]:** This feature gives the review and report on task based on its status.
 
 Navigation Path:
 * Select "Review Performance" option from main menu.
