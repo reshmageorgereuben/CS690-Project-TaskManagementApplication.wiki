@@ -279,12 +279,13 @@ Navigation Path:
 Flow Control
 - Main menu will be displayed below daily status update dashboard.
 
-**10) Review the status of tasks [FR10]:** This feature gives the review and report on task based on its status.
+**10)Analyze the daily productivity report [FR11]:** This feature gives the review and report on productivity on daily basis
 
 Navigation Path:
 * Select "Review Performance" option from main menu.
 
-<img width="397" height="369" alt="image" src="https://github.com/user-attachments/assets/23e88f8a-caed-44ae-97cf-903ce9c9bd48" />
+<img width="569" height="652" alt="image" src="https://github.com/user-attachments/assets/2feab0aa-0fea-45d2-9e10-c2c2d8674a08" />
+
 
 Flow Control
 - Main menu will be displayed below daily status update dashboard.
@@ -324,6 +325,17 @@ Flow Control
 - The user can choose to continue by entering "y / Y" or pressing "Enter". The system will then prompt the user to enter a task ID.
 - If the user enters "n / N", the system will return to the "Main Menu"
 - Any other input will display an "error message" and prompt the user to enter a valid response
+
+
+**Add User** :
+If user is accessing the application for the first, user will be prompted to enter name. The name will be stored in "users.txt" file from which we can access the data next.
+
+<img width="239" height="75" alt="image" src="https://github.com/user-attachments/assets/b96f6a95-d8b8-42a8-afea-e42d078d04ef" />
+
+
+
+<img width="507" height="468" alt="image" src="https://github.com/user-attachments/assets/a33b6963-1af0-4011-b288-47340dbc3749" />
+
 
 
 
