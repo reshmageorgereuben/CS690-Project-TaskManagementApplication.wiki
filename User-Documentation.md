@@ -257,11 +257,27 @@ Flow Control
 
 ** 8. Daily Status Update[FR9]: This feature helps user to get the information on the status of every task. It also allows user to change the status of the task.
 
-Daily Status Update dashboard gives task information such as task id, task name, description, deadline, priority, status
+Daily Status Update dashboard gives task information such as task id, task name, description, deadline, priority, status.
+
+Navigation Path:
+* Select "Daily Status Update" option from main menu.
 
 <img width="749" height="283" alt="image" src="https://github.com/user-attachments/assets/432b1c52-2ec2-4501-a09a-4574d1cdfd9f" />
 
 <img width="221" height="72" alt="image" src="https://github.com/user-attachments/assets/57376946-668d-4a6b-adb3-284556f9e0bc" />
+
+Flow Control
+- Main menu will be displayed after daily status update dashboard.
+
+** 9. Review the status of tasks [FR10]: This feature gives the review and report on task based on its status.
+
+Navigation Path:
+* Select "Review Performance" option from main menu.
+
+<img width="397" height="369" alt="image" src="https://github.com/user-attachments/assets/23e88f8a-caed-44ae-97cf-903ce9c9bd48" />
+
+Flow Control
+- Main menu will be displayed after daily status update dashboard.
 
 
 
