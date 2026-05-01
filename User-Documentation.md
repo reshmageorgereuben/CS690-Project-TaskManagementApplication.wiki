@@ -3,7 +3,7 @@ The task management application is a console based system that allows user to cr
 
 Existing features:
 
-The application starts with displaying menu with options to Create Task, View Task, Review Performance and Exit
+The application starts with displaying reminder dashboard and a menu with options to Create Task, View Task, Review Performance and Exit
 
 <img width="361" height="168" alt="image" src="https://github.com/user-attachments/assets/287a6b15-5a38-46a4-b7b4-6b8709c56332" />
 
@@ -231,6 +231,15 @@ Flow Control
 - The user can choose to continue by entering "y / Y" or pressing "Enter". The system will then prompt the user to enter a task ID.
 - If the user enters "n / N", the system will return to the "Main Menu"
 - Any other input will display an "error message" and prompt the user to enter a valid response.
+
+(Iteration 2)
+
+** Task Reminder Dashboard [FR7]: This feature help user to set reminder for the upcoming deadlines. It shows the list tasks that are due till tomorrow.
+
+
+Navigation Path:
+* Reminder dashboard is the first screen that is getting displayed when the application starts.
+<img width="431" height="198" alt="image" src="https://github.com/user-attachments/assets/cafc5602-4046-4abb-9e3a-4e1d84bb02f5" />
 
 
 
