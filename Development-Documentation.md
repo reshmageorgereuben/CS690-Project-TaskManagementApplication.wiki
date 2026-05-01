@@ -116,10 +116,13 @@ public class TaskItem
 
 8.8 . Reminder: Reminder Entity
 ```cs
- public int TaskID;
+public class Reminder
+{
+    public int TaskID;
     public string TaskName;
     public DateTime Deadline{ get; set; }
     public String Message { get; set; }
+}
 ```
 
 
