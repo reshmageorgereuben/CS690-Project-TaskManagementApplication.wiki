@@ -124,6 +124,22 @@ public class Reminder
     public String Message { get; set; }
 }
 ```
+## 9. Testing
+
+Added tests to verify functionality for the main modules of the application.  The application code was refactored from the iteration 1 to accommodate for testability.  
+
+9.1 What is tested
+
+| Test Class Name | Tested Module | Description
+| -------- | -------- |-------- |
+| TaskServiceTest.cs   | TaskService.cs   | Tests that verifies business logic like creating, updating, deleting tasks and its supporting methods.|
+| DataManagerTests.cs    | DataManager.cs   | Tests that verify the data in memory is accurate  |
+|FilesaverTests.cs | FileSaver.cs | Tests that verify read and write operations to the .txt file.|
+
+9.2 How to run test
+
+While the solution is open, open the terminal and run the command 
+`dotnet test`
 
 
 
