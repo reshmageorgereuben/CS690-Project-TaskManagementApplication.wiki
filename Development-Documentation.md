@@ -60,14 +60,20 @@ High Level Components:
   * Select task by id
   * Delete task by id
 
-6.5 Set Priority and Category
+6.5 Set Priority, Category, Status
   * Select task by id
-  * Set Priority or Category by id
+  * Set Priority/Category/Status by id
 
-6.5 Input Validation
+6.6 Input Validation
   * Task Name and Task description cannot have "|" symbol.
   * Deadline should be greater than or equal to today
   * Date validation on all date inputs
+
+6.7 Dashboards
+Task Reminder Dashboard: To give information on deadline
+Time Tracker Dashboard: gives information on time spent on each task
+Daily Status Update: Give information on status of each task and summary report.
+
 
 ## 7.File Storage Design
 
