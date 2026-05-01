@@ -78,6 +78,14 @@ High Level Components:
 
 ## 7.File Storage Design
 
+File: Users.txt
+
+Format: "Name"
+
+Example: "Reshma"
+
+Purpose: A rudimentary implementation of users table to allow for multiple users. 
+
 File: tasks-list.txt
 
 Format: `TaskId|TaskName|Description|Deadline|Priority|Category|Start Date|End Date|Status`
