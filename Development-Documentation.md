@@ -115,10 +115,12 @@ public class TaskItem
 8.7. TaskService.cs : Acts as business logic layer between Console UI and Data Manager.
 
 8.8 . Reminder: Reminder Entity
-` public int TaskID;
+```cs
+ public int TaskID;
     public string TaskName;
     public DateTime Deadline{ get; set; }
-    public String Message { get; set; }`
+    public String Message { get; set; }
+```
 
 
 
