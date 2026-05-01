@@ -279,6 +279,54 @@ Navigation Path:
 Flow Control
 - Main menu will be displayed below daily status update dashboard.
 
+**10) Review the status of tasks [FR10]:** This feature gives the review and report on task based on its status.
+
+Navigation Path:
+* Select "Review Performance" option from main menu.
+
+<img width="397" height="369" alt="image" src="https://github.com/user-attachments/assets/23e88f8a-caed-44ae-97cf-903ce9c9bd48" />
+
+Flow Control
+- Main menu will be displayed below daily status update dashboard.
+
+**11) Schedule Time block[FR6]:** This feature let user add/update start time and end time and show the estimated time.
+
+Navigation Path:
+* Start from the Main Menu
+* Select the "View Task" option
+* The system will display existing list of tasks
+
+* The user will prompted to enter a task id
+* Once the task id is entered, the system will validate the input
+* If the id is invalid, an error message is displayed and the user will be prompted with a confirmation message: "Do you want to continue managing tasks?
+* If the id is valid, a submenu will be displayed with the following options
+    - Update Task
+    - Delete Task
+    - Set Priority
+    - Set Category
+    - Schedule Time Block
+    - Track Time 
+    - Exit
+* The user must select the "Schedule Time Block" option from the submenu to proceed.
+<img width="1488" height="342" alt="image" src="https://github.com/user-attachments/assets/af52c115-9f1d-472a-8d06-5985be6ec2d7" />
+
+Inputs
+Start Time (Displayed with current value, optional to update)
+End Time (Displayed with current value, optional to update)
+
+<img width="1019" height="267" alt="image" src="https://github.com/user-attachments/assets/9076d831-a4ae-4e02-9bd4-219ea8a6c3eb" />
+
+Validation Rules:
+* End Time should be greater than Start Time
+
+Flow Control
+- After successfully scheduling the time block, the user will be prompted with a confirmation message: "Do you want to continue managing tasks?"
+- The user can choose to continue by entering "y / Y" or pressing "Enter". The system will then prompt the user to enter a task ID.
+- If the user enters "n / N", the system will return to the "Main Menu"
+- Any other input will display an "error message" and prompt the user to enter a valid response
+
+
+
 
 
 
