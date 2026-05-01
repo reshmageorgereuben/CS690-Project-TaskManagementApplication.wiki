@@ -281,7 +281,7 @@ Flow Control
 
 (Iteration 3)
 
-**10)Analyze the daily productivity report [FR11]:** This feature gives the review and report on productivity on daily basis
+**10) Analyze the daily productivity report [FR11]:** This feature gives the review and report on productivity on daily basis
 
 Navigation Path:
 * Select "Review Performance" option from main menu.
