@@ -277,7 +277,7 @@ Navigation Path:
 <img width="397" height="369" alt="image" src="https://github.com/user-attachments/assets/23e88f8a-caed-44ae-97cf-903ce9c9bd48" />
 
 Flow Control
-- Main menu will be displayed after daily status update dashboard.
+- Main menu will be displayed below daily status update dashboard.
 
 
 
