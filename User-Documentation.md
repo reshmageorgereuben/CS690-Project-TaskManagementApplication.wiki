@@ -9,7 +9,7 @@ The application starts with displaying reminder dashboard and a menu with option
 
 (Iteration 1) 
 
-**1) Create Task [FR1] :** This feature allows the user to add new task to the list.
+###**1) Create Task [FR1] :** This feature allows the user to add new task to the list.
 
 Navigation Path:
 * Start from the Main Menu
