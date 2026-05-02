@@ -63,7 +63,7 @@ Flow Control:
 <img width="304" height="36" alt="image" src="https://github.com/user-attachments/assets/9498cb8d-8d66-48a8-bac6-2df1a433a392" />
 
 
-**2) Update Task [FR2] :** This feature helps user to update existing task details.
+### 2) Update Task [FR2] : This feature helps user to update existing task details.
 
 
 Navigation Path:
@@ -87,7 +87,7 @@ Navigation Path:
 <img width="952" height="325" alt="image" src="https://github.com/user-attachments/assets/b4894da7-2e3d-478a-adf8-413664460616" />
 
 
-### Inputs
+Inputs
 
 - Task Name (Text Input – displayed with current value, optional to update)
 - Task Description (Text Input – displayed with current value, optional to update)
@@ -110,7 +110,7 @@ Flow Control
 - If the user enters "n / N", the system will return to the "Main Menu"
 - Any other input will display an "error message" and prompt the user to enter a valid response
 
-**3) Delete Task [FR3] :** This feature helps user to delete existing task.
+### 3) Delete Task [FR3] : This feature helps user to delete existing task.
 
 
 Navigation Path:
@@ -150,7 +150,7 @@ Flow Control
 - Any other input will display an "error message" and prompt the user to enter a valid response
 
 
-**4) Set Priority [FR4] :** This feature helps user to set priority for the selected task.
+### 4) Set Priority [FR4] :** This feature helps user to set priority for the selected task.
 
 
 Navigation Path:
@@ -191,7 +191,7 @@ Flow Control
 - If the user enters "n / N", the system will return to the "Main Menu"
 - Any other input will display an "error message" and prompt the user to enter a valid response.
 
-**5) Set Category[FR5] :** This feature helps user to set category for the selected task.
+### 5) Set Category[FR5] :** This feature helps user to set category for the selected task.
 
 
 Navigation Path:
@@ -233,7 +233,7 @@ Flow Control
 
 (Iteration 2)
 
-**6) Task Reminder Dashboard [FR7]:** This feature help user to set reminder for the upcoming deadlines. It shows the list tasks that are due till tomorrow.
+### 6) Task Reminder Dashboard [FR7]:** This feature help user to set reminder for the upcoming deadlines. It shows the list tasks that are due till tomorrow.
 
 
 Navigation Path:
@@ -244,7 +244,7 @@ Flow Control
 - Main menu will be displayed below the reminder dashboard.
 
 
-**7) Time Tracking dashboard [FR8]:** This feature help user to view the time spent on each task.
+### 7) Time Tracking dashboard [FR8]:** This feature help user to view the time spent on each task.
 
 
 Navigation Path:
@@ -255,7 +255,7 @@ Navigation Path:
 Flow Control
 - Main menu will be displayed below the time tracker dashboard.
 
-**8) Daily Status Update[FR9]:** This feature helps user to get the information on the status of every task. It also allows the user to change the status of a task.
+### 8) Daily Status Update[FR9]:** This feature helps user to get the information on the status of every task. It also allows the user to change the status of a task.
 
 Daily Status Update dashboard gives task information such as task id, task name, description, deadline, priority, status.
 
@@ -268,8 +268,7 @@ Navigation Path:
 
 Flow Control
 - Main menu will be displayed below daily status update dashboard.
-
-**9) Review the status of tasks [FR10]:** This feature gives the review and report on task based on its status.
+### 9) Review the status of tasks [FR10]:** This feature gives the review and report on task based on its status.
 
 Navigation Path:
 * Select "Review Performance" option from main menu.
@@ -281,7 +280,7 @@ Flow Control
 
 (Iteration 3)
 
-**10) Analyze the daily productivity report [FR11]:** This feature gives the review and report on productivity on daily basis
+### 10) Analyze the daily productivity report [FR11]:** This feature gives the review and report on productivity on daily basis
 
 Navigation Path:
 * Select "Review Performance" option from main menu.
@@ -292,7 +291,7 @@ Navigation Path:
 Flow Control
 - Main menu will be displayed below daily status update dashboard.
 
-**11) Schedule Time block[FR6]:** This feature let user add/update start time and end time and show the estimated time.
+### 11) Schedule Time block[FR6]:** This feature let user add/update start time and end time and show the estimated time.
 
 Navigation Path:
 * Start from the Main Menu
